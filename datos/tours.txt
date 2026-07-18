@@ -1,0 +1,6 @@
+codigo;nombre;destino;duracionHoras;precio;cuposDisponibles
+TR001;Travesia Lago Llanquihue;Lago Llanquihue;3;28000;20
+TR002;Ruta Gastronomica Colona;Frutillar;5;45000;15
+TR003;Excursion Saltos del Petrohue;Petrohue;8;62000;12
+TR004;Paseo Historico Aleman;Puerto Varas;4;32000;25
+TR005;Trekking Volcan Osorno;Volcan Osorno;10;78000;10

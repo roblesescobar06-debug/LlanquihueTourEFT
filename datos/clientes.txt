@@ -1,0 +1,5 @@
+nombre;rut;correo;calle;numero;comuna;region;telefono;preferencia
+Camila Fuentes;18234567-9;camila.fuentes@correo.cl;Los Aromos;450;Puerto Varas;Los Lagos;+56912345678;Paseos lacustres
+Diego Morales;16789012-1;diego.morales@correo.cl;Vicente Perez Rosales;1220;Llanquihue;Los Lagos;+56987654321;Rutas gastronomicas
+Valentina Rojas;19456123-7;valentina.rojas@correo.cl;Del Salvador;89;Frutillar;Los Lagos;+56911223344;Excursiones culturales
+Matias Contreras;17654321-3;matias.contreras@correo.cl;Bernardo OHiggins;733;Puerto Montt;Los Lagos;+56955667788;Trekking

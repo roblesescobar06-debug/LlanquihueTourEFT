@@ -1,0 +1,4 @@
+nombre;rut;correo;calle;numero;comuna;region;empresa;tipoServicio
+Patricia Leiva;13456789-9;contacto@transporteslago.cl;Ruta 5 Sur;2450;Puerto Montt;Los Lagos;Transportes Lago Sur;Transporte
+Sergio Miranda;12987654-9;reservas@hostalvolcanes.cl;Klenner;980;Puerto Varas;Los Lagos;Hostal Los Volcanes;Alojamiento
+Marcela Ortiz;15678234-3;contacto@saboresdelsur.cl;Philippi;321;Frutillar;Los Lagos;Sabores del Sur;Alimentacion

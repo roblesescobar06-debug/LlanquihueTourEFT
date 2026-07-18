@@ -1,0 +1,4 @@
+nombre;rut;correo;calle;numero;comuna;region;idioma;especialidad;aniosExperiencia
+Andres Soto;15234789-8;andres.soto@llanquihuetour.cl;Las Camelias;312;Llanquihue;Los Lagos;Ingles;Paseos lacustres;8
+Francisca Vera;14567890-0;francisca.vera@llanquihuetour.cl;Manuel Montt;145;Puerto Varas;Los Lagos;Aleman;Rutas culturales;12
+Rodrigo Nunez;16345678-8;rodrigo.nunez@llanquihuetour.cl;Los Colonos;678;Frutillar;Los Lagos;Portugues;Gastronomia local;5
